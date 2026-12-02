@@ -1,75 +1,32 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#090909">
-  <meta name="description" content="Explore M-Mira with an interactive 3D property experience.">
-  <title>M-Mira | Xaven 3D Experience</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
-  <link rel="stylesheet" href="css/responsive.css">
-  <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#10110b">
+<meta name="description" content="Explore M-Mira Wangsa Maju through an interactive 3D property experience.">
+<title>M-Mira | Xaven 3D Experience</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/responsive.css">
+<script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
 </head>
 <body>
-  <header class="site-header">
-    <a class="brand" href="#" aria-label="Xaven Property home"><span class="brand-mark">X</span><span>XAVEN <i>PROPERTY</i></span></a>
-    <span class="header-note">3D PROPERTY EXPERIENCE</span>
-    <a class="header-link" href="#contact">ENQUIRE <span>↗</span></a>
-  </header>
-
-  <main>
-    <section class="intro">
-      <div class="eyebrow"><span></span> A NEW WAY TO EXPLORE YOUR HOME</div>
-      <div class="intro-grid">
-        <div>
-          <p class="project-kicker">PROPERTY SHOWCASE / 001</p>
-          <h1 id="project-name">M-Mira</h1>
-          <p class="project-subtitle" id="project-tagline">Step by step to your dream home.</p>
-        </div>
-        <div class="intro-description">
-          <p>Explore the property from a new perspective. Rotate, zoom and experience the architecture in an interactive 3D space.</p>
-          <div class="project-meta"><span id="project-location">Location to be announced</span><span class="meta-divider"></span><span id="project-type">Residential</span></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="experience" aria-label="Interactive 3D building viewer">
-      <div class="viewer-topline"><span>01 / 3D BUILDING VIEW</span><span class="viewer-status"><span class="status-dot"></span><span id="viewer-status">MODEL PREPARATION</span></span></div>
-      <div class="viewer-shell">
-        <div class="viewer-placeholder" id="viewer-placeholder">
-          <div class="placeholder-orbit"><div class="orbit-ring"></div><div class="orbit-core">M</div></div>
-          <p class="placeholder-label">YOUR 3D EXPERIENCE STARTS HERE</p>
-          <h2>Building model in preparation</h2>
-          <p class="placeholder-copy">The project images will be used as references to create the 3D building model. Once the model is ready, you can rotate, zoom and view it in AR here.</p>
-          <span class="placeholder-chip">3D MODEL · COMING SOON</span>
-        </div>
-        <model-viewer id="building-viewer" class="building-viewer" camera-controls touch-action="pan-y" shadow-intensity="1" exposure="1" environment-image="neutral" ar ar-modes="scene-viewer quick-look webxr" loading="lazy" reveal="auto" hidden>
-          <button class="viewer-ar-button" slot="ar-button">VIEW IN YOUR SPACE ↗</button>
-        </model-viewer>
-        <div class="viewer-controls" id="viewer-controls" hidden>
-          <button type="button" id="reset-view" aria-label="Reset view">↺ <span>RESET VIEW</span></button>
-          <button type="button" id="fullscreen" aria-label="Fullscreen">⛶ <span>FULL SCREEN</span></button>
-        </div>
-      </div>
-      <div class="viewer-caption"><span>INTERACTIVE ARCHITECTURAL VISUALISATION</span><span>OPTIMISED FOR MOBILE & DESKTOP</span></div>
-    </section>
-
-    <section class="feature-strip">
-      <article><span class="feature-number">01</span><div><h3>Explore in 3D</h3><p>Rotate and inspect the building from different angles.</p></div></article>
-      <article><span class="feature-number">02</span><div><h3>View in AR</h3><p>Place the 3D model in your real-world surroundings.</p></div></article>
-      <article><span class="feature-number">03</span><div><h3>Made for mobile</h3><p>A responsive experience without installing an app.</p></div></article>
-    </section>
-
-    <section class="contact" id="contact">
-      <div><p class="project-kicker">TAKE THE NEXT STEP</p><h2>Find your place<br><em>with confidence.</em></h2></div>
-      <a class="contact-link" id="whatsapp-link" href="#" target="_blank" rel="noopener">ENQUIRE ABOUT M-MIRA <span>↗</span></a>
-    </section>
-  </main>
-  <footer><span>© <span id="year"></span> XAVEN PROPERTY</span><span>DESIGNED TO BE EXPERIENCED.</span></footer>
-  <script src="js/project-config.js"></script>
-  <script src="js/app.js"></script>
-</body>
-</html>
+<header class="site-header"><a class="brand" href="#"><span class="brand-mark">M</span><span>M-MIRA <i>WANGSA MAJU</i></span></a><span class="header-note">INTERACTIVE PROPERTY EXPERIENCE</span><a class="header-link" href="#contact">ENQUIRE ↗</a></header>
+<main>
+<section class="hero"><div class="hero-copy"><p class="eyebrow">A NEW WAY TO EXPLORE YOUR HOME</p><p class="project-kicker">MAH SING · WANGSA MAJU, KUALA LUMPUR</p><h1>M-Mira<span>.</span></h1><p class="hero-sub">Step by step to your dream home.</p><p class="hero-desc">Discover the architecture, explore the lifestyle facilities and step inside the layouts — all in one interactive experience.</p><div class="hero-facts"><span><b>40</b> STOREYS</span><span><b>633</b> UNITS</span><span><b>2.792</b> ACRES</span></div></div><div class="hero-art"><div class="tower-graphic"><div class="tower-top"></div><div class="tower-body"><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="tower-podium"></div></div><span class="art-caption">ARCHITECTURAL VISUALISATION<br>MODEL IN PREPARATION</span></div></section>
+<section class="experience" id="experience">
+<div class="section-heading"><div><p class="eyebrow">THE M-MIRA EXPERIENCE</p><h2>Explore every perspective.</h2></div><p>Choose an experience below to discover the building, its facilities and the spaces you could call home.</p></div>
+<nav class="experience-tabs" aria-label="3D experience sections"><button class="experience-tab active" data-view="building"><span>01</span> BUILDING</button><button class="experience-tab" data-view="facilities"><span>02</span> FACILITIES</button><button class="experience-tab" data-view="interior"><span>03</span> UNIT INTERIOR</button></nav>
+<div class="workspace">
+<aside class="side-panel"><p class="panel-label" id="panel-label">01 / BUILDING MODEL</p><h3 id="panel-title">The complete M-Mira</h3><p class="panel-copy" id="panel-copy">Explore the 40-storey residential tower and its podium. Rotate the model to view the architecture from every angle.</p>
+<div class="selector-block" id="facility-selector" hidden><p class="selector-label">SELECT A LEVEL</p><button class="choice active" data-level="1"><span>LEVEL 01</span><small>Arrival & lifestyle</small></button><button class="choice" data-level="8"><span>LEVEL 08</span><small>Pool & recreation deck</small></button><button class="choice" data-level="9"><span>LEVEL 09</span><small>Wellness & co-working</small></button></div>
+<div class="selector-block" id="unit-selector" hidden><p class="selector-label">SELECT YOUR LAYOUT</p><button class="choice active" data-unit="A"><span>TYPE A · 800 SQ.FT.</span><small>3 bedrooms · 2 bathrooms</small></button><button class="choice" data-unit="B"><span>TYPE B · 900 SQ.FT.</span><small>4 bedrooms · 2 bathrooms</small></button><button class="choice" data-unit="C"><span>TYPE C · 1,050 SQ.FT.</span><small>5 bedrooms · 3 bathrooms</small></button><p class="selector-note">Garden variants A1, B1 and C1 include an additional 119 sq.ft. garden area.</p></div>
+<div class="model-status"><span class="status-dot"></span><span id="model-status">3D MODEL ASSET REQUIRED</span></div><div class="panel-actions"><button class="outline-button" id="reset-view">↺ RESET VIEW</button><button class="outline-button" id="fullscreen">⛶ FULL SCREEN</button></div></aside>
+<div class="stage"><div class="stage-top"><span id="stage-title">M-MIRA / EXTERIOR</span><span class="stage-tag">INTERACTIVE PREVIEW</span></div>
+<div class="stage-visual" id="stage-visual"><div class="stage-placeholder" id="stage-placeholder"><div class="placeholder-symbol">M</div><p class="placeholder-overline" id="placeholder-overline">BUILDING MODEL</p><h3 id="placeholder-title">Your 3D building is being prepared</h3><p id="placeholder-copy">The Sales Kit provides architectural renderings and site visuals. A proper 3D model will be reconstructed and quality-checked before interactive rotation and AR are enabled.</p><span class="asset-pill">REFERENCE-BASED MODEL · NOT YET UPLOADED</span></div><model-viewer id="model-viewer" camera-controls touch-action="pan-y" shadow-intensity="1" exposure="1" environment-image="neutral" ar ar-modes="scene-viewer quick-look webxr" loading="lazy" reveal="auto" hidden><button class="ar-button" slot="ar-button">VIEW IN YOUR SPACE ↗</button></model-viewer><div class="stage-footnote" id="stage-footnote">REFERENCE: AGENT BRIEF · PAGES 4, 15, 18–23</div></div><div class="stage-bottom"><span>DRAG TO ROTATE · PINCH TO ZOOM</span><span id="stage-counter">01 / 03</span></div></div>
+</div>
+</section>
+<section class="facts-section"><p class="eyebrow">PROJECT AT A GLANCE</p><h2>Thoughtfully designed for modern living.</h2><div class="facts-grid"><article><b>40</b><span>STOREYS · 1 BLOCK</span></article><article><b>633</b><span>TOTAL RESIDENTIAL UNITS</span></article><article><b>5 + 1</b><span>LIFTS · 5 PASSENGER + 1 BOMBA</span></article><article><b>45+</b><span>SENSORY LIFESTYLE FACILITIES</span></article></div><p class="source-note">Project information transcribed from the M-Mira Agent Brief supplied for this prototype. Confirm latest details with the developer before marketing.</p></section>
+<section class="contact" id="contact"><div><p class="eyebrow">YOUR NEXT CHAPTER STARTS HERE</p><h2>Find your place<br><em>with confidence.</em></h2></div><a class="contact-link" id="whatsapp-link" href="#" target="_blank" rel="noopener">ENQUIRE ABOUT M-MIRA ↗</a></section>
+</main><footer><span>© <span id="year"></span> XAVEN PROPERTY</span><span>M-MIRA · WANGSA MAJU, KUALA LUMPUR</span></footer>
+<script src="js/project-config.js"></script><script src="js/app.js"></script>
+</body></html>
