@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090909">
+  <meta name="description" content="Explore M-Mira with an interactive 3D property experience.">
+  <title>M-Mira | Xaven 3D Experience</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Xaven Property home"><span class="brand-mark">X</span><span>XAVEN <i>PROPERTY</i></span></a>
+    <span class="header-note">3D PROPERTY EXPERIENCE</span>
+    <a class="header-link" href="#contact">ENQUIRE <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="intro">
+      <div class="eyebrow"><span></span> A NEW WAY TO EXPLORE YOUR HOME</div>
+      <div class="intro-grid">
+        <div>
+          <p class="project-kicker">PROPERTY SHOWCASE / 001</p>
+          <h1 id="project-name">M-Mira</h1>
+          <p class="project-subtitle" id="project-tagline">Step by step to your dream home.</p>
+        </div>
+        <div class="intro-description">
+          <p>Explore the property from a new perspective. Rotate, zoom and experience the architecture in an interactive 3D space.</p>
+          <div class="project-meta"><span id="project-location">Location to be announced</span><span class="meta-divider"></span><span id="project-type">Residential</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="experience" aria-label="Interactive 3D building viewer">
+      <div class="viewer-topline"><span>01 / 3D BUILDING VIEW</span><span class="viewer-status"><span class="status-dot"></span><span id="viewer-status">MODEL PREPARATION</span></span></div>
+      <div class="viewer-shell">
+        <div class="viewer-placeholder" id="viewer-placeholder">
+          <div class="placeholder-orbit"><div class="orbit-ring"></div><div class="orbit-core">M</div></div>
+          <p class="placeholder-label">YOUR 3D EXPERIENCE STARTS HERE</p>
+          <h2>Building model in preparation</h2>
+          <p class="placeholder-copy">The project images will be used as references to create the 3D building model. Once the model is ready, you can rotate, zoom and view it in AR here.</p>
+          <span class="placeholder-chip">3D MODEL · COMING SOON</span>
+        </div>
+        <model-viewer id="building-viewer" class="building-viewer" camera-controls touch-action="pan-y" shadow-intensity="1" exposure="1" environment-image="neutral" ar ar-modes="scene-viewer quick-look webxr" loading="lazy" reveal="auto" hidden>
+          <button class="viewer-ar-button" slot="ar-button">VIEW IN YOUR SPACE ↗</button>
+        </model-viewer>
+        <div class="viewer-controls" id="viewer-controls" hidden>
+          <button type="button" id="reset-view" aria-label="Reset view">↺ <span>RESET VIEW</span></button>
+          <button type="button" id="fullscreen" aria-label="Fullscreen">⛶ <span>FULL SCREEN</span></button>
+        </div>
+      </div>
+      <div class="viewer-caption"><span>INTERACTIVE ARCHITECTURAL VISUALISATION</span><span>OPTIMISED FOR MOBILE & DESKTOP</span></div>
+    </section>
+
+    <section class="feature-strip">
+      <article><span class="feature-number">01</span><div><h3>Explore in 3D</h3><p>Rotate and inspect the building from different angles.</p></div></article>
+      <article><span class="feature-number">02</span><div><h3>View in AR</h3><p>Place the 3D model in your real-world surroundings.</p></div></article>
+      <article><span class="feature-number">03</span><div><h3>Made for mobile</h3><p>A responsive experience without installing an app.</p></div></article>
+    </section>
+
+    <section class="contact" id="contact">
+      <div><p class="project-kicker">TAKE THE NEXT STEP</p><h2>Find your place<br><em>with confidence.</em></h2></div>
+      <a class="contact-link" id="whatsapp-link" href="#" target="_blank" rel="noopener">ENQUIRE ABOUT M-MIRA <span>↗</span></a>
+    </section>
+  </main>
+  <footer><span>© <span id="year"></span> XAVEN PROPERTY</span><span>DESIGNED TO BE EXPERIENCED.</span></footer>
+  <script src="js/project-config.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
